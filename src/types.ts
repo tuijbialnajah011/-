@@ -9,4 +9,5 @@ export interface Anime {
   status: string;
   score: number;
   genres: string[];
+  youtubeId?: string;
 }
