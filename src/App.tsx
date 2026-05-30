@@ -30,10 +30,10 @@ export default function App() {
         <div className="flex items-center gap-4">
           <button 
             onClick={() => setCurrentView('home')}
-            className="text-xl font-bold tracking-tight select-none"
+            className="text-xl font-bold tracking-tight select-none flex gap-1"
           >
-            <span className="text-red-500">Natty</span>
-            <span className="text-white">Stream</span>
+            <span className="text-red-500">𝗢𝗖𝗧𝗔𝗚𝗥𝗔𝗠</span>
+            <span className="text-white">𝗦𝗧𝗥𝗘𝗔𝗠</span>
           </button>
           
           <div className="hidden md:flex items-center gap-4 text-sm font-medium ml-4">
@@ -221,6 +221,11 @@ export default function App() {
           </div>
         )}
       </main>
+
+      {/* 🚀 Powered by 𝙱𝙹𝙴 ~ Clan */}
+      <footer className="py-8 text-center text-xs text-neutral-600 font-medium select-none">
+        Powered by <span className="text-red-500/80">𝙱𝙹𝙴 ~ Clan</span>
+      </footer>
     </div>
   );
 }
